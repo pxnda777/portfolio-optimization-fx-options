@@ -83,6 +83,22 @@ dependency-matrix samples, charts, and (for the main runner) `report.html`.
   jackpot months dominate) — report bootstrap CIs, treat point estimates as
   descriptive.
 
+## Data
+
+The `fxopt/data/fx_synthetic/` CSVs are a lawful, shareable example and run the
+full workflow end to end.
+
+Real FX data (`fxopt/data/fx_real/`) is **not** redistributed due to provider
+licensing. To reproduce with real data: obtain the series from the licensed
+provider, save CSVs with the same schema/filenames into `fxopt/data/fx_real/`,
+then run `python fxopt/run_backtest.py`.
+
+## Limitations
+
+- Results in `Execution Evidence/` were produced with [synthetic / licensed] data;
+  see `outputs/summary.json` for the run configuration.
+
+
 ---
 
 ## Credits / acknowledgements
